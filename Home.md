@@ -12,6 +12,8 @@ There are three ways to install. The best way is to download the latest release,
 
 Alternatively, if you have cloned this repository you can either copy ui and server-script into your install to overwrite everything, or run the python script [generate_mod.py](generate_mod.py) to generate a folder called media, then follow the same instructions as if you had downloaded the latest release.
 
+**WHEN PLAYING IT IS IMPERATIVE THAT THE HOST AND CLIENTS HAVE THE SAME CLIENT MODS ACTIVE IF THOSE CLIENT MODS AFFECT ANYTHING RELATED TO UNITS, LIKE THE MORE PEW PEW MOD, AND ESPECIALLY GALACTIC WAR OVERHAUL. OTHERWISE YOU <u>WILL</u> CRASH.**
+
 ## Uninstallation:
 1. In steam, go into the properties for Planetary Annihilation: Titans.
 <img width="400" height="238" alt="image" src="https://github.com/user-attachments/assets/1c40c3ef-b773-4e64-93d1-f0ae6b207c74" />
