@@ -5,7 +5,7 @@ For now only contains a guide on installation and uninstallation.
 ## Installation:
 There are three ways to install. The best way is to download the latest release, and then do the following:
 1. Unzip the media.zip file to get a 'media' folder.
-2. Copy all files and folders from 'media' to your PA Titans installation directory. So just drag and drop it like in the picture:
+2. Drag and drop 'media' to your PA Titans installation directory. So just drag and drop it like in the picture:
 <img width="920" height="969" alt="image" src="https://github.com/user-attachments/assets/2c309b91-5558-4139-86d5-26b3e61b3c0c" />
 
 3. Launch the game.
