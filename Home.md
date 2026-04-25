@@ -10,6 +10,8 @@ There are three ways to install. The best way is to download the latest release,
 
 3. Launch the game.
 
+**WHEN YOU EXTRACT, YOU MIGHT HAVE MADE A MEDIA FOLDER WITH A MEDIA FOLDER INSIDE OF IT. YOU WILL WANT TO MOVE THE INNER MEDIA FOLDER! NOT THE OUTER ONE! IF YOU INSTALL THIS AND DON'T SEE A MESSAGE ABOUT OVERWRITING FILES, YOU PROBABLY INSTALLED IT WRONG!**
+
 Alternatively, if you have cloned this repository you can either copy ui and server-script into your install to overwrite everything, or run the python script [generate_mod.py](generate_mod.py) to generate a folder called media, then follow the same instructions as if you had downloaded the latest release.
 
 Also note that this is all locally hosted, so the host NEEDS to either have a router with functioning UPnP and UPnP enabled in-game, or to port forward port 20545 (you might have luck with other ports being forwarded if you pass a custom launch argument via steam launch option to use a different port but in my experience that seemed way more buggy). Alternatively, if the host and all clients are on the same local area network, everything should work fine.
